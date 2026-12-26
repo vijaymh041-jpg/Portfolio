@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The portfolio is one page: `src/routes/index.tsx` composes section components from `src/components/portfolio/`, and all displayed content lives in `src/components/portfolio/data.ts`. Why: content edits stay in one file.
+- Dark is the default theme (`:root`); the `.light` class on `<html>` switches to light, set before paint by the inline script in `__root.tsx`. Why: avoids a flash of the wrong theme.
